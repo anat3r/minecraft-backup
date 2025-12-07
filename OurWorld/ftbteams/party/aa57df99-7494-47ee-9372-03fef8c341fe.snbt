@@ -1,0 +1,23 @@
+{
+	id: "aa57df99-7494-47ee-9372-03fef8c341fe"
+	type: "party"
+	owner: "6b01f99e-3870-452f-a63b-518a76fcd4ac"
+	ranks: {
+		6b01f99e-3870-452f-a63b-518a76fcd4ac: "owner"
+		1b800b44-ea58-42d6-a6e1-16c7dbfbd99a: "officer"
+	}
+	properties: {
+		"ftbteams:display_name": "Cool guys"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFDF"
+		"ftbteams:free_to_join": 1b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1764696786306L, text: "{\"color\":\"yellow\",\"translate\":\"ftbteams.message.joined\",\"with\":[{\"text\":\"AnatarG_\"}]}" }
+		{ from: "6b01f99e-3870-452f-a63b-518a76fcd4ac", date: 1764696786311L, text: "{\"color\":\"green\",\"translate\":\"ftbteams.message.invited\",\"with\":[{\"color\":\"yellow\",\"text\":\"_Kefir331_\"}]}" }
+		{ from: "00000000-0000-0000-0000-000000000000", date: 1764696792041L, text: "{\"color\":\"green\",\"translate\":\"ftbteams.message.joined\",\"with\":[{\"text\":\"_Kefir331_\"}]}" }
+		{ from: "6b01f99e-3870-452f-a63b-518a76fcd4ac", date: 1764700734660L, text: "{\"color\":\"green\",\"translate\":\"ftbteams.message.promoted\",\"with\":[{\"color\":\"yellow\",\"text\":\"_Kefir331_\"}]}" }
+	]
+	extra: { }
+}
