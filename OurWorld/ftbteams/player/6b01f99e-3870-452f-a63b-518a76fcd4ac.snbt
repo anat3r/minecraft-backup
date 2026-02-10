@@ -1,0 +1,15 @@
+{
+	id: "6b01f99e-3870-452f-a63b-518a76fcd4ac"
+	type: "player"
+	player_name: "AnatarGms"
+	ranks: { }
+	properties: {
+		"ftbteams:display_name": "AnatarG_"
+		"ftbteams:description": ""
+		"ftbteams:color": "#59FFDF"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
